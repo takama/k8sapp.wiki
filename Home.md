@@ -1,1 +1,1 @@
-Welcome to the k8sapp wiki!
+Welcome to the k8sapp wiki.
