@@ -1,5 +1,5 @@
 ## Milestone 0.1.0
-- [ ] Documentation, Milestones, Tasks
+- [x] Documentation, Milestones, Tasks
 
 ## Milestone 0.2.0
 - [ ] Create a simple base app in Golang
