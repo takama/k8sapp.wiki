@@ -7,7 +7,7 @@
 - [x] Add and setup Makefile, Dockerfile with dependencies
 
 ## Milestone 0.3.0
-- [ ] Add travis CI, codecov.io
+- [x] Add travis CI, codecov.io
 - [ ] Prepare the service configuration from environment
 - [ ] Prepare router interface
 - [ ] Add health checks
