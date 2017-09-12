@@ -8,8 +8,8 @@
 
 ## Milestone 0.3.0
 - [x] Add travis CI, codecov.io
-- [ ] Prepare the service configuration from environment
-- [ ] Prepare router interface
+- [x] Prepare the service configuration from environment
+- [x] Prepare router interface
 - [ ] Add health checks
 
 ## Milestone 0.4.0
