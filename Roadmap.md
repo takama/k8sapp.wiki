@@ -10,8 +10,9 @@
 - [x] Add travis CI, codecov.io
 - [x] Prepare the service configuration from environment
 - [x] Prepare router interface
-- [ ] Add health checks
+- [ч] Add health checks
 
 ## Milestone 0.4.0
-- [ ] Add signals handler
 - [ ] Add helm charts
+- [ ] Add info handler
+- [ ] Add signals handler
