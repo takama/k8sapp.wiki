@@ -13,6 +13,6 @@
 - [x] Add health checks
 
 ## Milestone 0.4.0
-- [ ] Add helm charts
-- [ ] Add info handler
+- [x] Add helm charts
+- [x] Add info handler
 - [ ] Add signals handler
