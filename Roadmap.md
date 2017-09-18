@@ -15,4 +15,4 @@
 ## Milestone 0.4.0
 - [x] Add helm charts
 - [x] Add info handler
-- [ ] Add signals handler
+- [x] Add signals handler
