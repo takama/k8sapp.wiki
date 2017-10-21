@@ -18,4 +18,4 @@
 - [x] Add signals handler
 
 ## Milestone 0.5.0
-- [ ] Move Bitroute to external packages
+- [x] Move internal router to external packages
