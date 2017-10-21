@@ -19,3 +19,6 @@
 
 ## Milestone 0.5.0
 - [x] Move internal router to external packages
+
+## Milestone 0.6.0
+- [ ] Create prometheus metrics
